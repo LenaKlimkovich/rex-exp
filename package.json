@@ -1,0 +1,37 @@
+{
+  "name": "rex-exp",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/LenaKlimkovich/rex-exp#readme",
+  "bugs": {
+    "url": "https://github.com/LenaKlimkovich/rex-exp/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LenaKlimkovich/rex-exp.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "main": "babel.config.js",
+  "scripts": {
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "build": "webpack --mode production",
+    "start": "webpack serve",
+    "test": "jest",
+    "test:coverage": "npm test -- --coverage"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.29.0",
+    "@babel/preset-env": "^7.29.0",
+    "@eslint/js": "^10.0.1",
+    "babel-jest": "^30.3.0",
+    "babel-loader": "^10.1.1",
+    "eslint": "^10.0.3",
+    "globals": "^17.4.0",
+    "jest": "^30.3.0",
+    "webpack": "^5.105.4",
+    "webpack-cli": "^7.0.0",
+    "webpack-dev-server": "^5.2.3"
+  }
+}
